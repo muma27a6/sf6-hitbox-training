@@ -1,0 +1,27 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell',
+    'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (prefers-color-scheme: dark) {
+    background: black;
+    color: white;
+  }
+}
+body.theme-dark {
+  background: black;
+  color: white;
+}
+body.theme-dark-transparent {
+  color: white;
+}
+* {
+  list-style: none;
+}
+ul {
+  margin: 0;
+  margin-block-start: 0;
+  padding-inline-start: 0;
+}
