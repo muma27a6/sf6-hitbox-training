@@ -21,8 +21,8 @@ importers:
         specifier: ^1.1.1
         version: 1.1.7(typedoc@0.24.8(typescript@5.9.3))
       '@rollup/plugin-commonjs':
-        specifier: ^25.0.0
-        version: 25.0.8(rollup@3.30.0)
+        specifier: ^29.0.3
+        version: 29.0.3(rollup@3.30.0)
       '@rollup/plugin-json':
         specifier: ^6.0.0
         version: 6.1.0(rollup@3.30.0)
@@ -1918,9 +1918,9 @@ packages:
       '@types/babel__core':
         optional: true
 
-  '@rollup/plugin-commonjs@25.0.8':
-    resolution: {integrity: sha512-ZEZWTK5n6Qde0to4vS9Mr5x/0UZoqCxPVR9KRUjU4kA2sO7GEUn1fop0DAwpO6z0Nw/kJON9bDmSxdWxO/TT1A==}
-    engines: {node: '>=14.0.0'}
+  '@rollup/plugin-commonjs@29.0.3':
+    resolution: {integrity: sha512-ZaOxZceP7SOUW7Lqw5IRVweSQYWaeIPnXIGLiB690EBA3FGJTO40EEr2L5yZplJWsgTCogILRSpcAe7+U0Otdg==}
+    engines: {node: '>=16.0.0 || 14 >= 14.17'}
     peerDependencies:
       rollup: ^2.68.0||^3.0.0||^4.0.0
     peerDependenciesMeta:
@@ -10973,14 +10973,15 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@rollup/plugin-commonjs@25.0.8(rollup@3.30.0)':
+  '@rollup/plugin-commonjs@29.0.3(rollup@3.30.0)':
     dependencies:
       '@rollup/pluginutils': 5.4.0(rollup@3.30.0)
       commondir: 1.0.1
       estree-walker: 2.0.2
-      glob: 8.1.0
+      fdir: 6.5.0(picomatch@4.0.5)
       is-reference: 1.2.1
       magic-string: 0.30.21
+      picomatch: 4.0.5
     optionalDependencies:
       rollup: 3.30.0
 
