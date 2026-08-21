@@ -1,0 +1,1116 @@
+{
+  "ryu": {
+    "nameZh": "隆",
+    "nameEn": "Ryu",
+    "capcomSlug": "ryu",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/ryu/movelist",
+    "moves": {
+      "special": {
+        "Hadoken": "波动拳",
+        "Shoryuken": "升龙拳",
+        "Tatsumaki Senpu-kyaku": "龙卷旋风腿",
+        "Aerial Tatsumaki Senpu-kyaku": "空中龙卷旋风腿",
+        "High Blade Kick": "上段足刀踢",
+        "Hashogeki": "波掌击",
+        "Denjin Charge": "电刃炼气"
+      },
+      "super": {
+        "Shinku Hadoken": "真空波动拳",
+        "Shin Hashogeki": "真・波掌击",
+        "Shin Shoryuken": "真・升龙拳"
+      },
+      "unique": {
+        "Collarbone Breaker": "锁骨破",
+        "Solar Plexus Strike": "鸽尾碎",
+        "Short Uppercut": "上突",
+        "Axe Kick": "旋风腿",
+        "Whirlwind Kick": "踵落",
+        "High Double Strike": "上段二连击",
+        "H": "不破三连击",
+        "_pairingNote": "en=8 zh=7"
+      },
+      "throws": {
+        "Shoulder Throw": "背负投",
+        "Somersault Throw": "巴投"
+      }
+    }
+  },
+  "luke": {
+    "nameZh": "卢克",
+    "nameEn": "Luke",
+    "capcomSlug": "luke",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/luke/movelist",
+    "moves": {
+      "special": {
+        "Sand Blast": "砂爆",
+        "Fatal Shot": "致命射击",
+        "Flash Knuckle": "上升勾拳",
+        "DDT": "灌篮",
+        "Aerial Flash Knuckle": "迅闪指节拳",
+        "Avenger": "深度死亡摔",
+        "No Chaser": "空中迅闪指节拳",
+        "Impaler": "复仇者",
+        "Rising Uppercut": "勇往直前",
+        "Slam Dunk": "穿刺者"
+      },
+      "super": {
+        "Vulcan Blast": "伏尔甘爆裂",
+        "Eraser": "蒸发暗令",
+        "Pale Rider": "灰马骑士"
+      },
+      "unique": {
+        "Rawhide": "生皮鞭",
+        "Suppressor": "枪械消音器",
+        "Outlaw Kick": "亡命踢",
+        "Double Impact": "双连冲击",
+        "Triple Impact": "三连冲击",
+        "Nose Breaker": "鼻破",
+        "Snapback Combo": "回返连击"
+      },
+      "throws": {
+        "Sweeper": "扫摔",
+        "Scrapper": "拳击手"
+      }
+    }
+  },
+  "jamie": {
+    "nameZh": "杰米",
+    "nameEn": "Jamie",
+    "capcomSlug": "jamie",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/jamie/movelist",
+    "moves": {
+      "special": {
+        "The Devil Inside": "魔身",
+        "Freeflow Strikes": "流醉拳",
+        "Freeflow Kicks": "流醉脚",
+        "Swagger Step": "醉疾步",
+        "Arrow Kick": "挽弓腿",
+        "Luminous Dive Kick": "无影踢",
+        "Bakkai": "爆回",
+        "Tenshin": "点辰",
+        "Swagger Hermit Punch": "疾步仙掌"
+      },
+      "super": {
+        "Breakin": "武丽禽",
+        "to change effect)": "绝唱魔身",
+        "The Devil s Song": "月牙叉炮",
+        "_pairingNote": "en=4 zh=3"
+      },
+      "unique": {
+        "Tensei Kick": "天晴腿",
+        "Phantom Sway": "幻醉舞",
+        "Falling Star Kick": "落星腿",
+        "Hermit s Elbow": "仙姑肘",
+        "Senei Kick": "旋影腿",
+        "Bitter Strikes": "锐钟打",
+        "Full Moon Kick": "圆月腿",
+        "Intoxicated Assault": "酩酊袭",
+        "Ransui Haze": "乱醉旋"
+      },
+      "throws": {
+        "Back Shaver": "背剪手",
+        "Wheel Punch": "转轮冲"
+      }
+    }
+  },
+  "chun-li": {
+    "nameZh": "春丽",
+    "nameEn": "Chun-Li",
+    "capcomSlug": "chunli",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/chunli/movelist",
+    "moves": {
+      "special": {
+        "Kikoken": "气功拳",
+        "Hundred Lightning Kicks": "百裂腿",
+        "Lightning Kick Barrage": "百裂连腿",
+        "Aerial Hundred Lightning Kicks": "空中百裂腿",
+        "Spinning Bird Kick": "回旋鹤脚踢",
+        "Hazanshu": "霸山踢",
+        "Tensho Kicks": "天升腿"
+      },
+      "super": {
+        "Kikosho": "气功掌",
+        "Aerial Kikosho": "空中气功掌",
+        "Hoyoku-sen": "凤翼扇",
+        "Soten Ranka": "苍天乱华"
+      },
+      "unique": {
+        "Swift Thrust": "三角跳",
+        "Hakkei": "追刺拳",
+        "Water Lotus Fist": "发劲",
+        "Yokusen Kick": "水莲掌",
+        "Falling Crane": "翼旋腿",
+        "Yoso Kick": "鹤脚落",
+        "Wall Jump": "鹰爪腿",
+        "Soaring Eagle Punches": "鹰嘴连拳",
+        "Serenity Stream": "行云流水",
+        "Orchid Palm": "兰华",
+        "Snake Strike": "长蛇打",
+        "Lotus Fist": "莲掌",
+        "Forward Strike": "前击",
+        "Senpu Kick": "仙风",
+        "Tenku Kick": "天空腿"
+      },
+      "throws": {
+        "Koshuto": "虎袭倒",
+        "Taiji Fan": "太极扇",
+        "Ryuseiraku": "龙星落"
+      }
+    }
+  },
+  "guile": {
+    "nameZh": "古烈",
+    "nameEn": "Guile",
+    "capcomSlug": "guile",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/guile/movelist",
+    "moves": {
+      "special": {
+        "Sonic Boom": "音速手刀 ①",
+        "+ an attack button simultaneously to change effect)": "空翻脚刀",
+        "Somersault Kick": "音速波刃",
+        "Sonic Blade": "音速交叠",
+        "Sonic Cross": "音速连破 ①",
+        "OD Sonic Cross": "音速连破 (派生)",
+        "_pairingNote": "en=7 zh=6"
+      },
+      "super": {
+        "Sonic Hurricane": "音速飓风",
+        "Solid Puncher": "实拳手",
+        "Crossfire Somersault": "交火脚刀"
+      },
+      "unique": {
+        "Full Bullet Magnum": "马格南满弹",
+        "Burning Straight": "燃烧直拳",
+        "Spinning Back Knuckle": "回旋反手拳",
+        "Knee Bazooka": "飞膝火箭炮",
+        "Rolling Sobat": "翻身后旋踢",
+        "Reverse Spin Kick": "倒旋踢",
+        "Guile High Kick": "古烈上段踢",
+        "Recoil Cannon": "反冲加农",
+        "Double Shot": "双射",
+        "Drake Fang": "龙牙连打",
+        "Phantom Cutter": "魅影切割"
+      },
+      "throws": {
+        "Dragon Suplex": "龙式过背摔",
+        "Judo Throw": "柔道摔",
+        "Flying Mare": "单臂摔",
+        "Flying Buster Drop": "空中爆落摔"
+      }
+    }
+  },
+  "kimberly": {
+    "nameZh": "金柏莉",
+    "nameEn": "Kimberly",
+    "capcomSlug": "kimberly",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/kimberly/movelist",
+    "moves": {
+      "special": {
+        "Bushin Senpukyaku": "武神旋风腿",
+        "Aerial Bushin Senpukyaku": "空中武神旋风腿",
+        "Sprint": "疾行",
+        "Emergency Stop": "急停止",
+        "Torso Cleaver": "体砍",
+        "Shadow Slide": "影捞い",
+        "Neck Hunter": "猎首",
+        "Arc Step": "弧空",
+        "Bushin Izuna Otoshi": "武神饭纲落",
+        "Bushin Hojin Kick": "武神矛刃腿",
+        "Vagabond Edge": "流转一文字",
+        "Hidden Variable": "彩隐形",
+        "Genius at Play": "招雷改造弹",
+        "Shuriken Bomb": "手里剑炸弹",
+        "Shuriken Bomb Spread": "手里剑乱爆弹",
+        "Nue Twister": "荒妖捻"
+      },
+      "super": {
+        "Bushin Beats": "武神乱拍舞",
+        "Bushin Thunderous Beats": "武神乱拍舞・雷谱",
+        "Bushin Scramble": "武神天翔亢龙",
+        "Soaring Bushin Scramble": "空中武神天翔亢龙",
+        "Bushin Ninjastar Cypher": "武神降神舞"
+      },
+      "unique": {
+        "Water Slicer Slide": "水漂腿",
+        "Windmill Kick": "风车踢",
+        "Hisen Kick": "飞箭踢",
+        "Step Up": "藩篱越",
+        "Elbow Drop": "肘落",
+        "Bushin Tiger Fangs": "武神虎连牙",
+        "Bushin Prism Strikes": "武神天架拳",
+        "Bushin Hellchain": "武神狱锁拳",
+        "Bushin Hellchain Throw": "武神狱锁投"
+      },
+      "throws": {
+        "Ripcord Throw": "绳缚背负投",
+        "Bell Ringer": "敲钟巴投"
+      }
+    }
+  },
+  "juri": {
+    "nameZh": "韩蛛俐",
+    "nameEn": "Juri",
+    "capcomSlug": "juri",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/juri/movelist",
+    "moves": {
+      "special": {
+        "Fuhajin": "风破刃",
+        "Saihasho": "岁破冲",
+        "L （": "暗剑杀",
+        "L to activate）": "五黄杀",
+        "Ankensatsu": "天穿轮",
+        "M （": "疾空闪",
+        "M to activate）": "死连闪",
+        "_pairingNote": "en=13 zh=7"
+      },
+      "super": {
+        "Sakkai Fuhazan": "杀界风破斩",
+        "Feng Shui Engine": "风水引擎",
+        "（ボタンホールドで突進）": "回旋断界落",
+        "_pairingNote": "en=4 zh=3"
+      },
+      "unique": {
+        "Kyosesho": "狂背掌",
+        "Senkai Kick": "歼回腿",
+        "Renko Kicks": "连克腿",
+        "Korenzan": "钩镰斩",
+        "Death Crest": "死纹踢"
+      },
+      "throws": {
+        "Spider Fang Throw": "蜘穿腿",
+        "Shadow Kick Throw": "苛影腿",
+        "Zanka-sen": "斩架闪"
+      }
+    }
+  },
+  "ken": {
+    "nameZh": "肯",
+    "nameEn": "Ken",
+    "capcomSlug": "ken",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/ken/movelist",
+    "moves": {
+      "special": {
+        "Hadoken": "波动拳",
+        "Shoryuken": "升龙拳",
+        "Tatsumaki Senpu-kyaku": "龙卷旋风腿",
+        "Aerial Tatsumaki Senpu-kyaku": "空中龙卷旋风腿",
+        "Dragonlash Kick": "龙尾腿",
+        "Jinrai Kick": "迅雷腿",
+        "Kazekama Shin Kick": "风镰踢 ①",
+        "Gorai Axe Kick": "轰雷落 ①",
+        "Senka Snap Kick": "闪火踢 ①",
+        "Kasai Thrust Kick": "火碎踢"
+      },
+      "super": {
+        "Dragonlash Flame": "龙尾烈脚",
+        "Shippu Jinrai-kyaku": "疾风迅雷腿",
+        "Shinryu Reppa": "神龙烈破"
+      },
+      "unique": {
+        "Quick Dash": "奋迅腿",
+        "Emergency Stop": "急停止",
+        "Thunder Kick": "紫电踵落",
+        "Forward Step Kick": "前踏踢",
+        "Chin Buster": "下颚双连",
+        "Triple Flash Kicks": "闪光连腿"
+      },
+      "throws": {
+        "Knee Strikes": "抓膝踢",
+        "Hell Wheel": "地狱车"
+      }
+    }
+  },
+  "blanka": {
+    "nameZh": "布兰卡",
+    "nameEn": "Blanka",
+    "capcomSlug": "blanka",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/blanka/movelist",
+    "moves": {
+      "special": {
+        "Electric Thunder": "雷霆放电",
+        "Rolling Attack": "回旋撞 ①",
+        "Vertical Rolling Attack": "空中回旋撞①",
+        "Backstep Rolling Attack": "上冲回旋撞 ①",
+        "Aerial Rolling Attack": "后翻回旋撞 ①",
+        "Wild Hunt": "野兽捕猎摔",
+        "Blanka-chan Bomb": "小布兰卡炸弹",
+        "Rolling Cannon": "回旋炮弹"
+      },
+      "super": {
+        "Shout of Earth": "大地狂啸",
+        "Lightning Beast": "电光猛兽",
+        "Ground Shave Cannonball": "掠地加农弹"
+      },
+      "unique": {
+        "Rock Crusher": "岩石打击",
+        "Double Knee Bombs": "双膝炸弹",
+        "Wild Edge": "野兽利刃",
+        "Wild Nail": "野兽锋爪",
+        "Amazon River Run": "亚马逊河流冲",
+        "Coward Crouch": "胆怯俯身",
+        "Wild Lift": "野兽上抛",
+        "Raid Jump": "突袭跳",
+        "Surprise Forward Hop": "惊乍前跳",
+        "Surprise Back Hop": "惊乍后跳"
+      },
+      "throws": {
+        "Wild Fang": "野兽獠牙",
+        "Jungle Flip": "丛林翻转",
+        "Wild Bites": "野兽啃咬"
+      }
+    }
+  },
+  "dhalsim": {
+    "nameZh": "达尔西姆",
+    "nameEn": "Dhalsim",
+    "capcomSlug": "dhalsim",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/dhalsim/movelist",
+    "moves": {
+      "special": {
+        "Yoga Fire": "瑜伽火球",
+        "Yoga Arch": "瑜伽弧",
+        "Yoga Flame": "瑜伽烈焰",
+        "Yoga Blast": "瑜伽彗星",
+        "Yoga Comet": "瑜伽爆炎",
+        "Yoga Float": "瑜伽漂浮",
+        "Aerial Yoga Float": "空中瑜伽漂浮",
+        "Yoga Teleport": "瑜伽瞬移",
+        "Aerial Yoga Teleport": "空中瑜伽瞬移"
+      },
+      "super": {
+        "Yoga Inferno": "瑜伽炼狱",
+        "Yoga Sunburst": "瑜伽日炙",
+        "Merciless Yoga": "瑜伽忘慈悲"
+      },
+      "unique": {
+        "Yoga Uppercut": "瑜伽上勾拳",
+        "Yoga Lance": "瑜伽长矛",
+        "Nirvana Punch": "涅槃拳",
+        "Agile Kick": "灵敏踢",
+        "Divine Kick": "合掌踢",
+        "Thrust Kick": "刺踢",
+        "Yoga Mountain": "瑜伽山",
+        "Karma Kick": "因果踢",
+        "Yoga Mummy": "锥钻头",
+        "Drill Kick": "锥钻踢"
+      },
+      "throws": {
+        "Yoga Smash": "瑜伽猛击",
+        "Yoga Throw": "瑜伽摔",
+        "Yoga Splash": "瑜伽泼"
+      }
+    }
+  },
+  "e-honda": {
+    "nameZh": "本田",
+    "nameEn": "E. Honda",
+    "capcomSlug": "ehonda",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/ehonda/movelist",
+    "moves": {
+      "special": {
+        "Hundred Hand Slap": "百裂张手",
+        "Sumo Headbutt": "超级头槌",
+        "Sumo Smash": "超级百贯落",
+        "Oicho Throw": "大银杏投",
+        "Sumo Dash": "相扑移步",
+        "Teppo Triple Slap": "铁炮掌",
+        "Taiho Cannon Lift": "大炮",
+        "Neko Damashi": "相扑猫骗",
+        "Sumo Spirit": "相扑魂"
+      },
+      "super": {
+        "Show of Force": "气势爆碎",
+        "Ultimate Killer Head Ram": "超级鬼无双",
+        "The Final Bout": "千秋乐"
+      },
+      "unique": {
+        "Harai Kick": "横扫踢",
+        "Power Stomp": "相扑力足",
+        "Flying Sumo Press": "相扑飞身压",
+        "Double Slaps": "双连张手",
+        "Toko Shizume": "地镇",
+        "_pairingNote": "en=7 zh=5"
+      },
+      "throws": {
+        "Saba Ori": "相扑鲭折",
+        "Tawara Throw": "土台投"
+      }
+    }
+  },
+  "dee-jay": {
+    "nameZh": "迪杰",
+    "nameEn": "Dee Jay",
+    "capcomSlug": "deejay",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/deejay/movelist",
+    "moves": {
+      "special": {
+        "Air Slasher": "破空飞刃",
+        "Jackknife Maximum": "屈体极点踢",
+        "Roll Through Feint": "机枪上勾拳",
+        "Quick Rolling Sobat": "佯动旋转步",
+        "Double Rolling Sobat": "快速翻身后旋踢",
+        "Machine Gun Uppercut": "双翻后旋踢",
+        "Jus Cool": "保持酷爽",
+        "Funky Slicer": "放克刀锋腿",
+        "Waning Moon": "残月",
+        "Maximum Strike": "极点上踢",
+        "Juggling Dash": "杂耍前冲",
+        "Juggling Sway": "花招摇摆"
+      },
+      "super": {
+        "The Greatest Sobat": "极炫后旋踢",
+        "Lowkey Sunrise Festival": "日出音乐节·低调",
+        "Marvelous Sunrise Festival": "日出音乐节·超凡 ①",
+        "Headliner Sunrise Festival": "日出音乐节·极点 ①",
+        "Climactic Strike": "激昂重拳",
+        "Encore Beat": "返场节拍",
+        "Weekend Pleasure": "周末狂欢夜"
+      },
+      "unique": {
+        "Knee Shot": "日出脚踝踢",
+        "Sunrise Heel": "破脸",
+        "Face Breaker": "飞膝撞",
+        "Threebeat Combo": "3拍连招",
+        "Dee Jay Special": "迪·杰特色",
+        "Funky Dance": "放克舞",
+        "Funky Dance Feint": "放克舞·假动作",
+        "Party in the Air": "空中聚会",
+        "Speedy Maracas": "砂槌节奏"
+      },
+      "throws": {
+        "Diss Track": "蹬踩·节拍",
+        "Flip Throw": "翻转摔"
+      }
+    }
+  },
+  "manon": {
+    "nameZh": "曼侬",
+    "nameEn": "Manon",
+    "capcomSlug": "manon",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/manon/movelist",
+    "moves": {
+      "special": {
+        "Manège Doré": "金色圆周转",
+        "Rond-point": "环岛点",
+        "Dégagé": "代噶热动作",
+        "Renversé": "芭蕾回旋",
+        "Grand Fouetté": "32圈挥舞转"
+      },
+      "super": {
+        "Arabesque": "阿拉贝斯克舞姿",
+        "Étoile": "明星舞者",
+        "Pas de Deux": "双人舞"
+      },
+      "unique": {
+        "Révérence": "屈膝礼",
+        "Tomoe Derrière": "巴拉后",
+        "À Terre": "地面动作",
+        "En Haut": "高位舞步",
+        "Temps Lié": "重心转移",
+        "Allongé": "阿隆热动作"
+      },
+      "throws": {
+        "Ouchi Gari": "大内刈",
+        "Uchi Mata": "内股"
+      }
+    }
+  },
+  "marisa": {
+    "nameZh": "玛丽莎",
+    "nameEn": "Marisa",
+    "capcomSlug": "marisa",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/marisa/movelist",
+    "moves": {
+      "special": {
+        "Gladius": "罗马短剑",
+        "Dimachaerus": "双剑角斗士",
+        "Phalanx": "方阵战型",
+        "Quadriga": "四马战车",
+        "Scutum": "罗马塔盾",
+        "Tonitrus": "雷鸣",
+        "Procella": "暴风雨",
+        "Enfold": "环抱"
+      },
+      "super": {
+        "Javelin of Marisa": "玛丽莎标枪",
+        "Meteorite": "陨石",
+        "Goddess of the Hunt": "狩猎女神"
+      },
+      "unique": {
+        "Marisa Style": "玛丽莎风格",
+        "Light Two Hitter": "轻双连",
+        "Medium Two Hitter": "中双连",
+        "Heavy Two Hitter": "重双连",
+        "Volare Combo": "飞空组合技",
+        "Caelum Arc": "伟大地堡",
+        "Magna Bunker": "天空之弧",
+        "Novacula Swipe": "利刃猛击",
+        "Novacula Thrust": "利刃连射",
+        "Malleus Breaker": "重锤连打",
+        "Falx Crusher": "方阵摧毁"
+      },
+      "throws": {
+        "Mounted Grace": "优雅骑乘",
+        "Ponte Milvio": "米尔维奥桥"
+      }
+    }
+  },
+  "jp": {
+    "nameZh": "JP",
+    "nameEn": "JP",
+    "capcomSlug": "jp",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/jp/movelist",
+    "moves": {
+      "special": {
+        "Triglav": "风神斯特利伯格",
+        "Stribog": "出行",
+        "Departure": "出行·窗口",
+        "Departure: Window": "出行·暗影",
+        "Departure: Shadow": "三头神特里格拉夫",
+        "Amnesia": "怪物托尔巴兰",
+        "Torbalan": "抱拥",
+        "Embrace": "失忆"
+      },
+      "super": {
+        "Chornobog": "黑神切尔纳伯格",
+        "Lovushka": "陷阱",
+        "Interdiction": "禁止"
+      },
+      "unique": {
+        "Guillotinna": "恶作剧",
+        "Malice": "断头台",
+        "Bylina": "俄罗斯史诗",
+        "Grom Strelka": "雷箭",
+        "Zilant": "龙兽吉兰特",
+        "Zilant Mid": "龙兽吉兰特·中",
+        "Zilant Low": "龙兽吉兰特·下"
+      },
+      "throws": {
+        "Ravina": "雪崩",
+        "Uragan": "暴风",
+        "Tornado": "龙卷风"
+      }
+    }
+  },
+  "zangief": {
+    "nameZh": "桑吉尔夫",
+    "nameEn": "Zangief",
+    "capcomSlug": "zangief",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/zangief/movelist",
+    "moves": {
+      "special": {
+        "Double Lariat": "双截旋风掌",
+        "Screw Piledriver": "螺旋打桩机",
+        "Borscht Dynamite": "罗宋汤爆炸",
+        "Russian Suplex": "俄式过背摔",
+        "Siberian Express": "西伯利亚快车",
+        "Tundra Storm": "冻原风暴"
+      },
+      "super": {
+        "Aerial Russian Slam": "空中俄式抱摔",
+        "Cyclone Lariat": "飓风双截掌",
+        "Bolshoi Storm Buster": "大剧院风暴炸弹摔"
+      },
+      "unique": {
+        "Hellstab": "地狱刺",
+        "Knee Hammer": "膝槌",
+        "Headbutt": "头槌",
+        "Cyclone Wheel Kick": "旋风轮转踢",
+        "Smetana Dropkick": "酸奶油飞身踢",
+        "Flying Body Press": "飞身压",
+        "Flying Headbutt": "空中头槌",
+        "Machine Gun Chops": "机枪手刀",
+        "Power Stomps": "能量踩踏"
+      },
+      "throws": {
+        "Bodyslam": "抱摔",
+        "Capture Suplex": "抓捕过背摔",
+        "German Suplex": "德式拱桥摔",
+        "Spinebuster": "脊背重摔",
+        "Russian Drop": "俄式坠击",
+        "Brain Buster": "脑部重摔"
+      }
+    }
+  },
+  "lily": {
+    "nameZh": "莉莉",
+    "nameEn": "Lily",
+    "capcomSlug": "lily",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/lily/movelist",
+    "moves": {
+      "special": {
+        "Condor Wind": "秃鹰潜",
+        "Condor Spire": "秃鹰风",
+        "Tomahawk Buster": "秃鹰尖",
+        "Condor Dive": "战斧灭",
+        "OD Condor Dive": "OD(Only) ┗ 斗爆秃鹰潜",
+        "Mexican Typhoon": "墨西哥台风"
+      },
+      "super": {
+        "Breezing Hawk": "轻风鹰",
+        "Thunderbird": "雷鸟",
+        "Soaring Thunderbird": "空中雷鸟",
+        "Raging Typhoon": "暴怒台风"
+      },
+      "unique": {
+        "Ridge Thrust": "冲断岭",
+        "Horn Breaker": "角骨破",
+        "Great Spin": "大回旋",
+        "Double Arrow": "双发箭",
+        "Desert Storm": "沙漠风暴"
+      },
+      "throws": {
+        "Canyon Throw": "峡谷摔",
+        "Falling Cliff": "落崖坠"
+      }
+    }
+  },
+  "cammy": {
+    "nameZh": "嘉米",
+    "nameEn": "Cammy",
+    "capcomSlug": "cammy",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/cammy/movelist",
+    "moves": {
+      "special": {
+        "Spiral Arrow": "螺旋飞箭",
+        "（Only": "神枪机兵",
+        "H can be held ）": "机兵突击",
+        "Cannon Spike": "快旋反转拳",
+        "Quick Spin Knuckle": "流氓组合技",
+        "Cannon Strike": "下铲刀锋腿",
+        "Hooligan Combination": "暗中佯动",
+        "Razor s Edge Slicer": "机兵突击",
+        "Reverse Edge": "倒翻刀锋腿",
+        "Fatal Leg Twister": "夺命旋风腿",
+        "_pairingNote": "en=11 zh=10"
+      },
+      "super": {
+        "Spin Drive Smasher": "螺旋驱动碎",
+        "Killer Bee Spin": "杀人蜂回旋",
+        "Aerial Killer Bee Spin": "空中杀人蜂回旋",
+        "Delta Red Assault": "红色三角洲强袭"
+      },
+      "unique": {
+        "Lift Uppercut": "上袭勾拳",
+        "Delayed Ripper": "延时死神",
+        "Assault Blade": "强袭利刃",
+        "Lift Combination": "上袭组合技",
+        "Swing Combination": "摇摆组合技"
+      },
+      "throws": {
+        "Rough Landing": "粗暴摔地",
+        "Delta Throw": "三角洲绞颈摔",
+        "Leg Scissors Choke": "双腿剪刀绞"
+      }
+    }
+  },
+  "rashid": {
+    "nameZh": "拉希德",
+    "nameEn": "Rashid",
+    "capcomSlug": "rashid",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/rashid/movelist",
+    "moves": {
+      "special": {
+        "Spinning Mixer": "旋风踢射",
+        "Eagle Spike": "雄鹰踢",
+        "Whirlwind Shot": "回旋搅",
+        "Arabian Cyclone": "阿拉伯飓风",
+        "Wing Stroke": "鹰翼式",
+        "Rolling Assault": "翻滚奇袭",
+        "Nail Assault": "痛踢奇袭",
+        "Arabian Skyhigh": "阿拉伯高空"
+      },
+      "super": {
+        "Super Rashid Kick": "超级拉希德踢",
+        "Ysaar": "龙卷风",
+        "Altair": "飞翔之鹰"
+      },
+      "unique": {
+        "Run": "三角跳",
+        "Backup": "奔跑",
+        "Tempest Moon": "后手",
+        "Flapping Spin": "风暴之月",
+        "Beak Assault": "鹰翼旋",
+        "Crescent Kick": "鹰喙袭",
+        "Blitz Strike": "新月踢",
+        "Aerial Shot": "闪电击",
+        "Rising Kick": "凌空射",
+        "Side Flip": "升空踢",
+        "Front Flip": "侧边翻转",
+        "Wall Jump": "前跳翻转"
+      },
+      "throws": {
+        "Riding Glider": "驾乘滑冲",
+        "Sunset Drop": "落日坠击",
+        "Desert Slider": "沙漠滑行"
+      }
+    }
+  },
+  "aki": {
+    "nameZh": "阿鬼",
+    "nameEn": "A.K.I.",
+    "capcomSlug": "aki",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/aki/movelist",
+    "moves": {
+      "special": {
+        "Nightshade Pulse": "紫烟炮",
+        "Nightshade Chaser": "紫烟追",
+        "Orchid Spring": "紫泡泉",
+        "Toxic Wreath": "紫泡撒",
+        "Serpent Lash": "蛇头鞭",
+        "Cruel Fate": "凶袭突",
+        "Snake Step": "蛇轻功",
+        "Sinister Slide": "恶鬼蛇行",
+        "Venomous Fang": "猛毒牙",
+        "Heel Strike": "蛇连咬",
+        "Entrapment": "雁字缠"
+      },
+      "super": {
+        "Deadly Implication": "死尸累累",
+        "Tainted Talons": "紫烟裂爪",
+        "Claws of Ya Zi": "睚眦"
+      },
+      "unique": {
+        "Pu Lao": "蒲牢",
+        "Chi Wen": "螭吻",
+        "Qiu Niu": "囚牛",
+        "Gong Fu": "蚣蝮",
+        "Hun Dun": "混沌",
+        "Qiong Qi": "穷奇"
+      },
+      "throws": {
+        "Whisper": "赑屃",
+        "Gluttony": "饕餮"
+      }
+    }
+  },
+  "ed": {
+    "nameZh": "爱德",
+    "nameEn": "Ed",
+    "capcomSlug": "ed",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/ed/movelist",
+    "moves": {
+      "special": {
+        "Psycho Spark": "精神力闪光",
+        "Psycho Shoot": "精神力反射",
+        "Psycho Uppercut": "精神力上勾拳",
+        "Psycho Blitz": "精神力闪攻",
+        "Psycho Flicker": "精神力闪刺拳",
+        "Kill Rush": "诛杀步 (前方)",
+        "while charging an attack to activate)": "诛杀开关·破碎",
+        "Kill Switch Break": "诛杀开关·追逐",
+        "Kill Switch Chaser": "诛杀步 (后方)"
+      },
+      "super": {
+        "Psycho Storm": "精神力风暴",
+        "Psycho Cannon": "精神力炮弹",
+        "Psycho Chamber": "精神力空间"
+      },
+      "unique": {
+        "Psycho Knuckle": "精神力冲拳",
+        "Cobra Punch": "眼镜蛇拳",
+        "Flicker Combination": "闪刺组合技",
+        "Body Blow Combination": "上体组合拳",
+        "Hitman Combination": "杀手组合技",
+        "Low Smash Combination": "低重击组合技"
+      },
+      "throws": {
+        "Face Buster": "脸部炸弹摔",
+        "Rib Crusher": "肋骨粉碎摔"
+      }
+    }
+  },
+  "akuma": {
+    "nameZh": "豪鬼",
+    "nameEn": "Akuma",
+    "capcomSlug": "akuma",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/akuma/movelist",
+    "moves": {
+      "special": {
+        "_pairingNote": "en=0 zh=16"
+      },
+      "super": {
+        "_pairingNote": "en=0 zh=7"
+      },
+      "unique": {
+        "_pairingNote": "en=0 zh=7"
+      },
+      "throws": {
+        "_pairingNote": "en=0 zh=2"
+      }
+    }
+  },
+  "m-bison": {
+    "nameZh": "维加",
+    "nameEn": "M. Bison",
+    "capcomSlug": "vega_mbison",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/vega_mbison/movelist",
+    "moves": {
+      "special": {
+        "Psycho Crusher Attack": "精神力旋转冲",
+        "Double Knee Press": "双膝爆",
+        "Backfist Combo": "反手拳连招",
+        "Shadow Rise": "影升",
+        "Head Press": "头部踏压",
+        "Somersault Skull Diver": "┃ ┗ 空翻头骨落",
+        "Devil Reverse": "逆魔破",
+        "_pairingNote": "en=7 zh=9"
+      },
+      "super": {
+        "Knee Press Nightmare": "膝爆梦魇",
+        "Psycho Punisher": "精神力惩罚者",
+        "Unlimited Psycho Crusher": "最终精神力旋冲",
+        "_pairingNote": "en=3 zh=4"
+      },
+      "unique": {
+        "Psycho Hammer": "精神重锤",
+        "Evil Knee": "邪恶之膝",
+        "Hover Kick": "滑铲踢",
+        "Shadow Hammer": "重影锤",
+        "Shadow Spear": "邪影矛",
+        "Hell Attack": "地狱攻击"
+      },
+      "throws": {
+        "Deadly Throw": "夺命摔",
+        "Death Tower": "死亡之塔"
+      }
+    }
+  },
+  "terry": {
+    "nameZh": "特瑞",
+    "nameEn": "Terry",
+    "capcomSlug": "terry",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/terry/movelist",
+    "moves": {
+      "special": {
+        "Power Wave": "能量波",
+        "Round Wave": "圆波",
+        "Quick Burn": "快速燃烧",
+        "Burning Knuckle": "燃烧指节",
+        "Power Charge": "升龙摔",
+        "Crack Shoot": "能量冲锋",
+        "Rising Tackle": "崩裂喷射"
+      },
+      "super": {
+        "Buster Wolf": "非凡之狼",
+        "Power Geyser": "能量喷泉",
+        "Twin Geyser": "↓↙←↙→ + HP+MK",
+        "（After Power Geyser connects）": "双重能量喷泉",
+        "Triple Geyser": "三重能量喷泉",
+        "（After Twin Geyser connects）": "升龙牙",
+        "_pairingNote": "en=7 zh=6"
+      },
+      "unique": {
+        "Hammer Punch": "重锤拳",
+        "Power Drive": "能量驱动",
+        "Power Shoot": "能量投篮",
+        "Power Dunk": "能量灌篮",
+        "Passing Sway": "穿越摇摆",
+        "Jumping Lariat": "跳跃臂勾",
+        "（After Passing Sway connects）": "跳跃膝撞",
+        "Jumping Knee": "火焰踢",
+        "_pairingNote": "en=9 zh=8"
+      },
+      "throws": {
+        "Grasping Upper": "强袭投",
+        "Buster Throw": "破坏投"
+      }
+    }
+  },
+  "mai": {
+    "nameZh": "舞",
+    "nameEn": "Mai",
+    "capcomSlug": "mai",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/mai/movelist",
+    "moves": {
+      "special": {
+        "Kachousen": "花蝶扇",
+        "Midare Kachousen": "乱花蝶扇",
+        "Ryuuenbu": "龙炎舞",
+        "Hissatsu Shinobi Bachi": "必杀忍蜂",
+        "Hishou Ryuuenjin": "飞翔龙炎阵",
+        "Musasabi no Mai": "鼯鼠之舞"
+      },
+      "super": {
+        "Kagerou no Mai": "阳炎之舞",
+        "Chou Hissatsu Shinobi Bachi": "超必杀忍蜂",
+        "Air Chou Hissatsu Shinobi Bachi": "空中超必杀忍蜂",
+        "Shiranui Ryuu: Enbu Ada Zakura": "不知火流·炎舞仇樱"
+      },
+      "unique": {
+        "Senkotsu Uchi": "扇骨打",
+        "Hien Ren Kyaku": "飞燕连脚",
+        "Hoshi Kujaku": "星孔雀"
+      },
+      "throws": {
+        "Shiranui Gourin": "不知火刚临",
+        "Fuusha Kuzushi": "风车崩",
+        "Yume Zakura": "梦樱"
+      }
+    }
+  },
+  "elena": {
+    "nameZh": "艾琳娜",
+    "nameEn": "Elena",
+    "capcomSlug": "elena",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/elena/movelist",
+    "moves": {
+      "special": {
+        "Rhino Horn": "犀角踢",
+        "Scratch Wheel": "轮刮踢",
+        "Lynx Song": "旋转镰刀",
+        "Leopard Snap": "连结回旋",
+        "（During OD Lynx Song）": "连结之歌",
+        "Harvest Circle": "花豹迅击",
+        "Mallet Smash": "圆弧收割",
+        "Lynx Whirl": "猛锤踢",
+        "Spinning Scythe": "连结回旋",
+        "（During OD Spinning Scythe）": "半月弧影踢",
+        "_pairingNote": "en=11 zh=10"
+      },
+      "super": {
+        "Meteor Volley": "流星凌空踢",
+        "Revival Dance": "复苏之歌",
+        "to change effect)": "草原之歌",
+        "_pairingNote": "en=4 zh=3"
+      },
+      "unique": {
+        "Slide": "滑铲",
+        "Round Arch": "圆弧踢",
+        "Starling Beak": "椋鸟喙啄",
+        "Handstand Whip": "倒立腿鞭",
+        "Hind Kick": "后蹄踢",
+        "Fluttering Lark": "云雀振翅",
+        "Turning Tail": "回旋尾鞭",
+        "Trunk Slap": "象鼻掴打",
+        "Soaring Raid": "翱翔奇袭",
+        "Raptor Range": "猛禽突击"
+      },
+      "throws": {
+        "Leg Tackle": "腿锁摔",
+        "Leg Lift Throw": "腿举抛"
+      }
+    }
+  },
+  "sagat": {
+    "nameZh": "沙加特",
+    "nameEn": "Sagat",
+    "capcomSlug": "sagat",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/sagat/movelist",
+    "moves": {
+      "special": {
+        "High Tiger Shot": "猛虎波",
+        "Low Tiger Shot": "下段猛虎波",
+        "Tiger Uppercut": "猛虎升龙破",
+        "Tiger Knee Crush": "猛虎跳膝撞",
+        "Tiger Nexus": "猛虎连结",
+        "Mighty Tiger": "猛虎威击",
+        "Greedy Tiger": "猛虎贪婪",
+        "Nova Tiger": "猛虎新星"
+      },
+      "super": {
+        "Tiger Cannon": "猛虎炮",
+        "Savage Tiger": "残暴之虎",
+        "Savage Tiger Raid": "残暴之虎突袭",
+        "Savage Tiger Zenith": "残暴之虎巅峰",
+        "Savage Tiger Pendulum": "残暴之虎摆荡",
+        "Savage Tiger Stomp": "残暴之虎重锤",
+        "Tiger Vanquisher": "猛虎征服者"
+      },
+      "unique": {
+        "Tiger Heavy Elbow": "猛虎重砸肘",
+        "Tiger Monolith": "猛虎巨石",
+        "Low Step Kick": "前踏低扫踢",
+        "High Step Kick": "前踏高扫踢",
+        "Middle Step Kick": "前踏中扫踢",
+        "Tiger Sting": "猛虎扎",
+        "Tiger Slash": "猛虎斩",
+        "Tiger Rise": "猛虎升"
+      },
+      "throws": {
+        "Tiger Hang": "猛虎悬",
+        "Tiger Carry": "猛虎摔"
+      }
+    }
+  },
+  "c-viper": {
+    "nameZh": "深红毒蛇",
+    "nameEn": "C. Viper",
+    "capcomSlug": "cviper",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/cviper/movelist",
+    "moves": {
+      "special": {
+        "Thunder Dash": "雷电掴打",
+        "Tracer Combination": "追踪组合技",
+        "Feint": "假动作",
+        "Burning Kick": "烈焰踢",
+        "Knuckled Pursuit": "追击冲拳",
+        "Double Burn": "双重灼烧",
+        "Aerial Burning Kick": "空中烈焰踢",
+        "Seismic Hammer": "震地重锤",
+        "Focus Force": "假动作",
+        "_pairingNote": "en=9 zh=10"
+      },
+      "super": {
+        "Limit Decoupler": "弹击步",
+        "Mission Complete": "任务终结",
+        "Hard Luck Rejector": "厄运排斥者"
+      },
+      "unique": {
+        "Viper Elbow": "毒蛇肘击",
+        "Double Kick": "双连踢",
+        "High Jump": "大跳跃",
+        "_pairingNote": "en=4 zh=3"
+      },
+      "throws": {
+        "High Impulse": "过载脉冲",
+        "Thunder Cradle": "闪电怀抱"
+      }
+    }
+  },
+  "alex": {
+    "nameZh": "阿里克斯",
+    "nameEn": "Alex",
+    "capcomSlug": "alex",
+    "movelistUrl": "https://www.streetfighter.com/6/zh-hans/character/alex/movelist",
+    "moves": {
+      "special": {
+        "Flash Axe": "闪光手斧",
+        "Flash Chop": "闪光手刀",
+        "Aerial Knee Smash": "空中膝撞",
+        "Power Bomb": "炸弹摔",
+        "Hyper Bomb": "超级炸弹"
+      },
+      "super": {
+        "Raging Spear": "狂怒飞冲",
+        "Sledgecross Hammer": "交叉猛摔",
+        "Omega Wing Buster": "最终臂摔",
+        "The Final Prison": "终极捕获"
+      },
+      "unique": {
+        "Prowler Stance": "手刀",
+        "Low Rush": "斜踩",
+        "Low Retreat": "飞身交叉劈",
+        "Slashing Elbow": "掌击",
+        "Palm Jab": "螺旋坠",
+        "Shoulder Launcher": "破坏姿势",
+        "Heavy Lariat": "前滑步",
+        "Tactical Hop": "后滑步",
+        "Air Stampede": "肘斩",
+        "Sweep Combination": "掌刺",
+        "Hyper Takedown": "肩撞",
+        "Dangerous Armbar": "重臂勾",
+        "Chop": "策略跳",
+        "Oblique Stomp": "空落踩",
+        "Flying Cross Chop": "扫腿组合技",
+        "Palm Strikes": "超级放倒",
+        "Twisted Drop": "危险肘固"
+      },
+      "throws": {
+        "Arm Lock": "臂锁",
+        "Guillotine Hammer": "断头重锤",
+        "Illegal Knees": "犯规膝撞"
+      }
+    }
+  }
+}

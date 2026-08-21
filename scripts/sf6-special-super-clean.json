@@ -1,0 +1,1616 @@
+{
+  "ryu": {
+    "nameZh": "隆",
+    "nameEn": "Ryu",
+    "moves": {
+      "skill_name_ryu_501": {
+        "nameEn": "Hadoken",
+        "nameZh": "波动拳"
+      },
+      "skill_name_ryu_502": {
+        "nameEn": "Shoryuken",
+        "nameZh": "升龙拳"
+      },
+      "skill_name_ryu_503": {
+        "nameEn": "Tatsumaki Senpu-kyaku",
+        "nameZh": "龙卷旋风腿"
+      },
+      "skill_name_ryu_504": {
+        "nameEn": "Aerial Tatsumaki Senpu-kyaku",
+        "nameZh": "空中龙卷旋风腿"
+      },
+      "skill_name_ryu_505": {
+        "nameEn": "High Blade Kick",
+        "nameZh": "上段足刀踢"
+      },
+      "skill_name_ryu_506": {
+        "nameEn": "Hashogeki",
+        "nameZh": "波掌击"
+      },
+      "skill_name_ryu_507": {
+        "nameEn": "Denjin Charge",
+        "nameZh": "电刃炼气"
+      },
+      "skill_name_ryu_601": {
+        "nameEn": "Shinku Hadoken",
+        "nameZh": "真空波动拳"
+      },
+      "skill_name_ryu_602": {
+        "nameEn": "Shin Hashogeki",
+        "nameZh": "真・波掌击"
+      },
+      "skill_name_ryu_603": {
+        "nameEn": "Shin Shoryuken",
+        "nameZh": "真・升龙拳"
+      }
+    }
+  },
+  "luke": {
+    "nameZh": "卢克",
+    "nameEn": "Luke",
+    "moves": {
+      "skill_name_luke_501": {
+        "nameEn": "Sand Blast",
+        "nameZh": "砂爆"
+      },
+      "skill_name_luke_502": {
+        "nameEn": "Fatal Shot",
+        "nameZh": "上升勾拳"
+      },
+      "skill_name_luke_503": {
+        "nameEn": "Flash Knuckle",
+        "nameZh": "迅闪指节拳"
+      },
+      "skill_name_luke_504": {
+        "nameEn": "DDT",
+        "nameZh": "空中迅闪指节拳"
+      },
+      "skill_name_luke_505": {
+        "nameEn": "Aerial Flash Knuckle",
+        "nameZh": "复仇者"
+      },
+      "skill_name_luke_506": {
+        "nameEn": "Avenger",
+        "nameZh": "砂爆"
+      },
+      "skill_name_luke_507": {
+        "nameEn": "No Chaser",
+        "nameZh": "上升勾拳"
+      },
+      "skill_name_luke_508": {
+        "nameEn": "Impaler",
+        "nameZh": "迅闪指节拳"
+      },
+      "skill_name_luke_509": {
+        "nameEn": "Rising Uppercut",
+        "nameZh": "空中迅闪指节拳"
+      },
+      "skill_name_luke_510": {
+        "nameEn": "Slam Dunk",
+        "nameZh": "复仇者"
+      },
+      "skill_name_luke_601": {
+        "nameEn": "Vulcan Blast",
+        "nameZh": "伏尔甘爆裂"
+      },
+      "skill_name_luke_602": {
+        "nameEn": "Eraser",
+        "nameZh": "蒸发暗令"
+      },
+      "skill_name_luke_603": {
+        "nameEn": "Pale Rider",
+        "nameZh": "灰马骑士"
+      }
+    }
+  },
+  "jamie": {
+    "nameZh": "杰米",
+    "nameEn": "Jamie",
+    "moves": {
+      "skill_name_jamie_501": {
+        "nameEn": "The Devil Inside",
+        "nameZh": "魔身"
+      },
+      "skill_name_jamie_502": {
+        "nameEn": "Freeflow Strikes",
+        "nameZh": "流醉拳"
+      },
+      "skill_name_jamie_503": {
+        "nameEn": "Freeflow Kicks",
+        "nameZh": "流醉脚"
+      },
+      "skill_name_jamie_504": {
+        "nameEn": "Swagger Step",
+        "nameZh": "醉疾步"
+      },
+      "skill_name_jamie_505": {
+        "nameEn": "Arrow Kick",
+        "nameZh": "挽弓腿"
+      },
+      "skill_name_jamie_506": {
+        "nameEn": "Luminous Dive Kick",
+        "nameZh": "无影踢"
+      },
+      "skill_name_jamie_507": {
+        "nameEn": "Bakkai",
+        "nameZh": "爆回"
+      },
+      "skill_name_jamie_508": {
+        "nameEn": "Tenshin",
+        "nameZh": "点辰"
+      },
+      "skill_name_jamie_509": {
+        "nameEn": "Swagger Hermit Punch",
+        "nameZh": "疾步仙掌"
+      },
+      "skill_name_jamie_601": {
+        "nameEn": "Breakin'",
+        "nameZh": "武丽禽"
+      },
+      "skill_name_jamie_602": {
+        "nameEn": "The Devil's Song",
+        "nameZh": "绝唱魔身"
+      },
+      "skill_name_jamie_603": {
+        "nameEn": "Getsuga Saiho",
+        "nameZh": "月牙叉炮"
+      }
+    }
+  },
+  "chun-li": {
+    "nameZh": "春丽",
+    "nameEn": "Chun-Li",
+    "moves": {
+      "skill_name_chunli_501": {
+        "nameEn": "Kikoken",
+        "nameZh": "气功拳"
+      },
+      "skill_name_chunli_502": {
+        "nameEn": "Hundred Lightning Kicks",
+        "nameZh": "百裂腿"
+      },
+      "skill_name_chunli_503": {
+        "nameEn": "Lightning Kick Barrage",
+        "nameZh": "空中百裂腿"
+      },
+      "skill_name_chunli_504": {
+        "nameEn": "Aerial Hundred Lightning Kicks",
+        "nameZh": "回旋鹤脚踢"
+      },
+      "skill_name_chunli_505": {
+        "nameEn": "Spinning Bird Kick",
+        "nameZh": "霸山踢"
+      },
+      "skill_name_chunli_506": {
+        "nameEn": "Hazanshu",
+        "nameZh": "天升腿"
+      },
+      "skill_name_chunli_507": {
+        "nameEn": "Tensho Kicks",
+        "nameZh": "气功拳"
+      },
+      "skill_name_chunli_601": {
+        "nameEn": "Kikosho",
+        "nameZh": "气功掌"
+      },
+      "skill_name_chunli_602": {
+        "nameEn": "Aerial Kikosho",
+        "nameZh": "空中气功掌"
+      },
+      "skill_name_chunli_603": {
+        "nameEn": "Hoyoku-sen",
+        "nameZh": "凤翼扇"
+      },
+      "skill_name_chunli_604": {
+        "nameEn": "Soten Ranka",
+        "nameZh": "苍天乱华"
+      }
+    }
+  },
+  "guile": {
+    "nameZh": "古烈",
+    "nameEn": "Guile",
+    "moves": {
+      "skill_name_guile_501": {
+        "nameEn": "Sonic Boom",
+        "nameZh": "音速手刀 ①"
+      },
+      "skill_name_guile_502": {
+        "nameEn": "Somersault Kick",
+        "nameZh": "空翻脚刀"
+      },
+      "skill_name_guile_503": {
+        "nameEn": "Sonic Blade",
+        "nameZh": "音速波刃"
+      },
+      "skill_name_guile_504": {
+        "nameEn": "Sonic Cross",
+        "nameZh": "OD┣ 音速交叠"
+      },
+      "skill_name_guile_505": {
+        "nameEn": "OD Sonic Cross",
+        "nameZh": "OD(only) ┗ 斗爆音速交叠"
+      },
+      "skill_name_guile_506": {
+        "nameEn": "Sonic Break",
+        "nameZh": "音速连破 (派生)"
+      },
+      "skill_name_guile_507": {
+        "nameEn": "Sonic Break",
+        "nameZh": "音速连破 (派生)"
+      },
+      "skill_name_guile_601": {
+        "nameEn": "Sonic Hurricane",
+        "nameZh": "音速飓风"
+      },
+      "skill_name_guile_602": {
+        "nameEn": "Solid Puncher",
+        "nameZh": "实拳手"
+      },
+      "skill_name_guile_603": {
+        "nameEn": "Crossfire Somersault",
+        "nameZh": "交火脚刀"
+      }
+    }
+  },
+  "kimberly": {
+    "nameZh": "金柏莉",
+    "nameEn": "Kimberly",
+    "moves": {
+      "skill_name_kimberly_501": {
+        "nameEn": "Bushin Senpukyaku",
+        "nameZh": "武神旋风腿"
+      },
+      "skill_name_kimberly_502": {
+        "nameEn": "Aerial Bushin Senpukyaku",
+        "nameZh": "空中武神旋风腿"
+      },
+      "skill_name_kimberly_503": {
+        "nameEn": "Sprint",
+        "nameZh": "疾行"
+      },
+      "skill_name_kimberly_504": {
+        "nameEn": "Emergency Stop",
+        "nameZh": "流转一文字"
+      },
+      "skill_name_kimberly_505": {
+        "nameEn": "Torso Cleaver",
+        "nameZh": "彩隐形"
+      },
+      "skill_name_kimberly_506": {
+        "nameEn": "Shadow Slide",
+        "nameZh": "招雷改造弹"
+      },
+      "skill_name_kimberly_507": {
+        "nameEn": "Neck Hunter",
+        "nameZh": "手里剑炸弹"
+      },
+      "skill_name_kimberly_508": {
+        "nameEn": "Arc Step",
+        "nameZh": "手里剑乱爆弹"
+      },
+      "skill_name_kimberly_509": {
+        "nameEn": "Bushin Izuna Otoshi",
+        "nameZh": "荒妖捻"
+      },
+      "skill_name_kimberly_510": {
+        "nameEn": "Bushin Hojin Kick",
+        "nameZh": "武神旋风腿"
+      },
+      "skill_name_kimberly_511": {
+        "nameEn": "Vagabond Edge",
+        "nameZh": "空中武神旋风腿"
+      },
+      "skill_name_kimberly_512": {
+        "nameEn": "Hidden Variable",
+        "nameZh": "疾行"
+      },
+      "skill_name_kimberly_513": {
+        "nameEn": "Genius at Play",
+        "nameZh": "流转一文字"
+      },
+      "skill_name_kimberly_514": {
+        "nameEn": "Shuriken Bomb",
+        "nameZh": "彩隐形"
+      },
+      "skill_name_kimberly_515": {
+        "nameEn": "Shuriken Bomb Spread",
+        "nameZh": "招雷改造弹"
+      },
+      "skill_name_kimberly_516": {
+        "nameEn": "Nue Twister",
+        "nameZh": "手里剑炸弹"
+      },
+      "skill_name_kimberly_601": {
+        "nameEn": "Bushin Beats",
+        "nameZh": "武神乱拍舞"
+      },
+      "skill_name_kimberly_602": {
+        "nameEn": "Bushin Thunderous Beats",
+        "nameZh": "武神乱拍舞·雷谱"
+      },
+      "skill_name_kimberly_603": {
+        "nameEn": "Bushin Scramble",
+        "nameZh": "武神天翔亢龙"
+      },
+      "skill_name_kimberly_604": {
+        "nameEn": "Soaring Bushin Scramble",
+        "nameZh": "空中武神天翔亢龙"
+      },
+      "skill_name_kimberly_605": {
+        "nameEn": "Bushin Ninjastar Cypher",
+        "nameZh": "武神降神舞"
+      }
+    }
+  },
+  "juri": {
+    "nameZh": "韩蛛俐",
+    "nameEn": "Juri",
+    "moves": {
+      "skill_name_juri_501": {
+        "nameEn": "Fuhajin",
+        "nameZh": "风破刃"
+      },
+      "skill_name_juri_502": {
+        "nameEn": "Saihasho",
+        "nameZh": "岁破冲"
+      },
+      "skill_name_juri_503": {
+        "nameEn": "Ankensatsu",
+        "nameZh": "暗剑杀"
+      },
+      "skill_name_juri_504": {
+        "nameEn": "Go Ohsatsu",
+        "nameZh": "五黄杀"
+      },
+      "skill_name_juri_505": {
+        "nameEn": "Tensenrin",
+        "nameZh": "天穿轮"
+      },
+      "skill_name_juri_506": {
+        "nameEn": "Shiku-sen",
+        "nameZh": "疾空闪"
+      },
+      "skill_name_juri_507": {
+        "nameEn": "Shiren-sen",
+        "nameZh": "风破刃"
+      },
+      "skill_name_juri_601": {
+        "nameEn": "Sakkai Fuhazan",
+        "nameZh": "杀界风破斩"
+      },
+      "skill_name_juri_602": {
+        "nameEn": "Feng Shui Engine",
+        "nameZh": "风水引擎"
+      },
+      "skill_name_juri_603": {
+        "nameEn": "Kaisen Dankai Raku",
+        "nameZh": "回旋断界落"
+      }
+    }
+  },
+  "ken": {
+    "nameZh": "肯",
+    "nameEn": "Ken",
+    "moves": {
+      "skill_name_ken_501": {
+        "nameEn": "Hadoken",
+        "nameZh": "波动拳"
+      },
+      "skill_name_ken_502": {
+        "nameEn": "Shoryuken",
+        "nameZh": "升龙拳"
+      },
+      "skill_name_ken_503": {
+        "nameEn": "Tatsumaki Senpu-kyaku",
+        "nameZh": "龙卷旋风腿"
+      },
+      "skill_name_ken_504": {
+        "nameEn": "Aerial Tatsumaki Senpu-kyaku",
+        "nameZh": "空中龙卷旋风腿"
+      },
+      "skill_name_ken_505": {
+        "nameEn": "Dragonlash Kick",
+        "nameZh": "龙尾腿"
+      },
+      "skill_name_ken_506": {
+        "nameEn": "Jinrai Kick",
+        "nameZh": "迅雷腿"
+      },
+      "skill_name_ken_507": {
+        "nameEn": "Kazekama Shin Kick",
+        "nameZh": "火碎踢"
+      },
+      "skill_name_ken_508": {
+        "nameEn": "Gorai Axe Kick",
+        "nameZh": "波动拳"
+      },
+      "skill_name_ken_509": {
+        "nameEn": "Senka Snap Kick",
+        "nameZh": "升龙拳"
+      },
+      "skill_name_ken_510": {
+        "nameEn": "Kasai Thrust Kick",
+        "nameZh": "龙卷旋风腿"
+      },
+      "skill_name_ken_601": {
+        "nameEn": "Dragonlash Flame",
+        "nameZh": "龙尾烈脚"
+      },
+      "skill_name_ken_602": {
+        "nameEn": "Shippu Jinrai-kyaku",
+        "nameZh": "疾风迅雷腿"
+      },
+      "skill_name_ken_603": {
+        "nameEn": "Shinryu Reppa",
+        "nameZh": "神龙烈破"
+      }
+    }
+  },
+  "blanka": {
+    "nameZh": "布兰卡",
+    "nameEn": "Blanka",
+    "moves": {
+      "skill_name_blanka_501": {
+        "nameEn": "Electric Thunder",
+        "nameZh": "雷霆放电"
+      },
+      "skill_name_blanka_502": {
+        "nameEn": "Rolling Attack",
+        "nameZh": "回旋撞 ①"
+      },
+      "skill_name_blanka_503": {
+        "nameEn": "Vertical Rolling Attack",
+        "nameZh": "空中回旋撞①"
+      },
+      "skill_name_blanka_504": {
+        "nameEn": "Backstep Rolling Attack",
+        "nameZh": "上冲回旋撞 ①"
+      },
+      "skill_name_blanka_505": {
+        "nameEn": "Aerial Rolling Attack",
+        "nameZh": "后翻回旋撞 ①"
+      },
+      "skill_name_blanka_506": {
+        "nameEn": "Wild Hunt",
+        "nameZh": "野兽捕猎摔"
+      },
+      "skill_name_blanka_507": {
+        "nameEn": "Blanka-chan Bomb",
+        "nameZh": "小布兰卡炸弹"
+      },
+      "skill_name_blanka_508": {
+        "nameEn": "Rolling Cannon",
+        "nameZh": "回旋炮弹"
+      },
+      "skill_name_blanka_601": {
+        "nameEn": "Shout of Earth",
+        "nameZh": "大地狂啸"
+      },
+      "skill_name_blanka_602": {
+        "nameEn": "Lightning Beast",
+        "nameZh": "电光猛兽"
+      },
+      "skill_name_blanka_603": {
+        "nameEn": "Ground Shave Cannonball",
+        "nameZh": "掠地加农弹"
+      }
+    }
+  },
+  "dhalsim": {
+    "nameZh": "达尔西姆",
+    "nameEn": "Dhalsim",
+    "moves": {
+      "skill_name_dhalsim_501": {
+        "nameEn": "Yoga Fire",
+        "nameZh": "瑜伽火球"
+      },
+      "skill_name_dhalsim_502": {
+        "nameEn": "Yoga Arch",
+        "nameZh": "瑜伽弧"
+      },
+      "skill_name_dhalsim_503": {
+        "nameEn": "Yoga Flame",
+        "nameZh": "瑜伽烈焰"
+      },
+      "skill_name_dhalsim_504": {
+        "nameEn": "Yoga Blast",
+        "nameZh": "瑜伽彗星"
+      },
+      "skill_name_dhalsim_505": {
+        "nameEn": "Yoga Comet",
+        "nameZh": "瑜伽爆炎"
+      },
+      "skill_name_dhalsim_506": {
+        "nameEn": "Yoga Float",
+        "nameZh": "瑜伽漂浮"
+      },
+      "skill_name_dhalsim_507": {
+        "nameEn": "Aerial Yoga Float",
+        "nameZh": "空中瑜伽漂浮"
+      },
+      "skill_name_dhalsim_508": {
+        "nameEn": "Yoga Teleport",
+        "nameZh": "瑜伽瞬移"
+      },
+      "skill_name_dhalsim_509": {
+        "nameEn": "Aerial Yoga Teleport",
+        "nameZh": "空中瑜伽瞬移"
+      },
+      "skill_name_dhalsim_601": {
+        "nameEn": "Yoga Inferno",
+        "nameZh": "瑜伽炼狱"
+      },
+      "skill_name_dhalsim_602": {
+        "nameEn": "Yoga Sunburst",
+        "nameZh": "瑜伽日炙"
+      },
+      "skill_name_dhalsim_603": {
+        "nameEn": "Merciless Yoga",
+        "nameZh": "瑜伽忘慈悲"
+      }
+    }
+  },
+  "e-honda": {
+    "nameZh": "本田",
+    "nameEn": "E. Honda",
+    "moves": {
+      "skill_name_ehonda_501": {
+        "nameEn": "Hundred Hand Slap",
+        "nameZh": "百裂张手"
+      },
+      "skill_name_ehonda_502": {
+        "nameEn": "Sumo Headbutt",
+        "nameZh": "超级头槌"
+      },
+      "skill_name_ehonda_503": {
+        "nameEn": "Sumo Smash",
+        "nameZh": "超级百贯落"
+      },
+      "skill_name_ehonda_504": {
+        "nameEn": "Oicho Throw",
+        "nameZh": "大银杏投"
+      },
+      "skill_name_ehonda_505": {
+        "nameEn": "Sumo Dash",
+        "nameZh": "相扑移步"
+      },
+      "skill_name_ehonda_506": {
+        "nameEn": "Teppo Triple Slap",
+        "nameZh": "相扑猫骗"
+      },
+      "skill_name_ehonda_507": {
+        "nameEn": "Taiho Cannon Lift",
+        "nameZh": "相扑魂"
+      },
+      "skill_name_ehonda_508": {
+        "nameEn": "Neko Damashi",
+        "nameZh": "百裂张手"
+      },
+      "skill_name_ehonda_509": {
+        "nameEn": "Sumo Spirit",
+        "nameZh": "超级头槌"
+      },
+      "skill_name_ehonda_601": {
+        "nameEn": "Show of Force",
+        "nameZh": "气势爆碎"
+      },
+      "skill_name_ehonda_602": {
+        "nameEn": "Ultimate Killer Head Ram",
+        "nameZh": "超级鬼无双"
+      },
+      "skill_name_ehonda_603": {
+        "nameEn": "The Final Bout",
+        "nameZh": "千秋乐"
+      }
+    }
+  },
+  "dee-jay": {
+    "nameZh": "迪杰",
+    "nameEn": "Dee Jay",
+    "moves": {
+      "skill_name_deejay_501": {
+        "nameEn": "Air Slasher",
+        "nameZh": "破空飞刃"
+      },
+      "skill_name_deejay_502": {
+        "nameEn": "Jackknife Maximum",
+        "nameZh": "屈体极点踢"
+      },
+      "skill_name_deejay_503": {
+        "nameEn": "Roll Through Feint",
+        "nameZh": "机枪上勾拳"
+      },
+      "skill_name_deejay_504": {
+        "nameEn": "Quick Rolling Sobat",
+        "nameZh": "佯动旋转步"
+      },
+      "skill_name_deejay_505": {
+        "nameEn": "Double Rolling Sobat",
+        "nameZh": "快速翻身后旋踢"
+      },
+      "skill_name_deejay_506": {
+        "nameEn": "Machine Gun Uppercut",
+        "nameZh": "双翻后旋踢"
+      },
+      "skill_name_deejay_507": {
+        "nameEn": "Jus Cool",
+        "nameZh": "保持酷爽"
+      },
+      "skill_name_deejay_508": {
+        "nameEn": "Funky Slicer",
+        "nameZh": "破空飞刃"
+      },
+      "skill_name_deejay_509": {
+        "nameEn": "Waning Moon",
+        "nameZh": "屈体极点踢"
+      },
+      "skill_name_deejay_510": {
+        "nameEn": "Maximum Strike",
+        "nameZh": "机枪上勾拳"
+      },
+      "skill_name_deejay_511": {
+        "nameEn": "Juggling Dash",
+        "nameZh": "佯动旋转步"
+      },
+      "skill_name_deejay_512": {
+        "nameEn": "Juggling Sway",
+        "nameZh": "快速翻身后旋踢"
+      },
+      "skill_name_deejay_601": {
+        "nameEn": "The Greatest Sobat",
+        "nameZh": "极炫后旋踢"
+      },
+      "skill_name_deejay_602": {
+        "nameEn": "Lowkey Sunrise Festival",
+        "nameZh": "日出音乐节·低调"
+      },
+      "skill_name_deejay_603": {
+        "nameEn": "Marvelous Sunrise Festival",
+        "nameZh": "日出音乐节·超凡 ①"
+      },
+      "skill_name_deejay_604": {
+        "nameEn": "Headliner Sunrise Festival",
+        "nameZh": "日出音乐节·极点 ①"
+      },
+      "skill_name_deejay_605": {
+        "nameEn": "Climactic Strike",
+        "nameZh": "激昂重拳"
+      },
+      "skill_name_deejay_606": {
+        "nameEn": "Encore Beat",
+        "nameZh": "返场节拍"
+      },
+      "skill_name_deejay_607": {
+        "nameEn": "Weekend Pleasure",
+        "nameZh": "周末狂欢夜"
+      }
+    }
+  },
+  "manon": {
+    "nameZh": "曼侬",
+    "nameEn": "Manon",
+    "moves": {
+      "skill_name_manon_501": {
+        "nameEn": "Manège Doré",
+        "nameZh": "金色圆周转"
+      },
+      "skill_name_manon_502": {
+        "nameEn": "Rond-point",
+        "nameZh": "环岛点"
+      },
+      "skill_name_manon_503": {
+        "nameEn": "Dégagé",
+        "nameZh": "代噶热动作"
+      },
+      "skill_name_manon_504": {
+        "nameEn": "Renversé",
+        "nameZh": "芭蕾回旋"
+      },
+      "skill_name_manon_505": {
+        "nameEn": "Grand Fouetté",
+        "nameZh": "金色圆周转"
+      },
+      "skill_name_manon_506": {
+        "nameEn": "Renversé (Feint)",
+        "nameZh": "环岛点"
+      },
+      "skill_name_manon_601": {
+        "nameEn": "Arabesque",
+        "nameZh": "阿拉贝斯克舞姿"
+      },
+      "skill_name_manon_602": {
+        "nameEn": "Étoile",
+        "nameZh": "明星舞者"
+      },
+      "skill_name_manon_603": {
+        "nameEn": "Pas de Deux",
+        "nameZh": "双人舞"
+      }
+    }
+  },
+  "marisa": {
+    "nameZh": "玛丽莎",
+    "nameEn": "Marisa",
+    "moves": {
+      "skill_name_marisa_501": {
+        "nameEn": "Gladius",
+        "nameZh": "罗马短剑"
+      },
+      "skill_name_marisa_502": {
+        "nameEn": "Dimachaerus",
+        "nameZh": "双剑角斗士"
+      },
+      "skill_name_marisa_503": {
+        "nameEn": "Phalanx",
+        "nameZh": "方阵战型"
+      },
+      "skill_name_marisa_504": {
+        "nameEn": "Quadriga",
+        "nameZh": "四马战车"
+      },
+      "skill_name_marisa_505": {
+        "nameEn": "Scutum",
+        "nameZh": "罗马塔盾"
+      },
+      "skill_name_marisa_506": {
+        "nameEn": "Tonitrus",
+        "nameZh": "罗马短剑"
+      },
+      "skill_name_marisa_507": {
+        "nameEn": "Procella",
+        "nameZh": "双剑角斗士"
+      },
+      "skill_name_marisa_508": {
+        "nameEn": "Enfold",
+        "nameZh": "方阵战型"
+      },
+      "skill_name_marisa_601": {
+        "nameEn": "Javelin of Marisa",
+        "nameZh": "玛丽莎标枪"
+      },
+      "skill_name_marisa_602": {
+        "nameEn": "Meteorite",
+        "nameZh": "陨石"
+      },
+      "skill_name_marisa_603": {
+        "nameEn": "Goddess of the Hunt",
+        "nameZh": "狩猎女神"
+      }
+    }
+  },
+  "jp": {
+    "nameZh": "JP",
+    "nameEn": "JP",
+    "moves": {
+      "skill_name_jp_501": {
+        "nameEn": "Triglav",
+        "nameZh": "风神斯特利伯格"
+      },
+      "skill_name_jp_502": {
+        "nameEn": "Stribog",
+        "nameZh": "出行"
+      },
+      "skill_name_jp_503": {
+        "nameEn": "Departure",
+        "nameZh": "三头神特里格拉夫"
+      },
+      "skill_name_jp_504": {
+        "nameEn": "Departure: Window",
+        "nameZh": "怪物托尔巴兰"
+      },
+      "skill_name_jp_505": {
+        "nameEn": "Departure: Shadow",
+        "nameZh": "抱拥"
+      },
+      "skill_name_jp_506": {
+        "nameEn": "Amnesia",
+        "nameZh": "失忆"
+      },
+      "skill_name_jp_507": {
+        "nameEn": "Torbalan",
+        "nameZh": "风神斯特利伯格"
+      },
+      "skill_name_jp_508": {
+        "nameEn": "Embrace",
+        "nameZh": "出行"
+      },
+      "skill_name_jp_601": {
+        "nameEn": "Chornobog",
+        "nameZh": "黑神切尔纳伯格"
+      },
+      "skill_name_jp_602": {
+        "nameEn": "Lovushka",
+        "nameZh": "陷阱"
+      },
+      "skill_name_jp_603": {
+        "nameEn": "Interdiction",
+        "nameZh": "禁止"
+      }
+    }
+  },
+  "zangief": {
+    "nameZh": "桑吉尔夫",
+    "nameEn": "Zangief",
+    "moves": {
+      "skill_name_zangief_501": {
+        "nameEn": "Double Lariat",
+        "nameZh": "双截旋风掌"
+      },
+      "skill_name_zangief_502": {
+        "nameEn": "Screw Piledriver",
+        "nameZh": "螺旋打桩机"
+      },
+      "skill_name_zangief_503": {
+        "nameEn": "Borscht Dynamite",
+        "nameZh": "罗宋汤爆炸"
+      },
+      "skill_name_zangief_504": {
+        "nameEn": "Russian Suplex",
+        "nameZh": "俄式过背摔"
+      },
+      "skill_name_zangief_505": {
+        "nameEn": "Siberian Express",
+        "nameZh": "西伯利亚快车"
+      },
+      "skill_name_zangief_506": {
+        "nameEn": "Tundra Storm",
+        "nameZh": "冻原风暴"
+      },
+      "skill_name_zangief_601": {
+        "nameEn": "Aerial Russian Slam",
+        "nameZh": "空中俄式抱摔"
+      },
+      "skill_name_zangief_602": {
+        "nameEn": "Cyclone Lariat",
+        "nameZh": "飓风双截掌"
+      },
+      "skill_name_zangief_603": {
+        "nameEn": "Bolshoi Storm Buster",
+        "nameZh": "大剧院风暴炸弹摔"
+      }
+    }
+  },
+  "lily": {
+    "nameZh": "莉莉",
+    "nameEn": "Lily",
+    "moves": {
+      "skill_name_lily_501": {
+        "nameEn": "Condor Wind",
+        "nameZh": "秃鹰潜"
+      },
+      "skill_name_lily_502": {
+        "nameEn": "Condor Spire",
+        "nameZh": "秃鹰风"
+      },
+      "skill_name_lily_503": {
+        "nameEn": "Tomahawk Buster",
+        "nameZh": "秃鹰尖"
+      },
+      "skill_name_lily_504": {
+        "nameEn": "Condor Dive",
+        "nameZh": "战斧灭"
+      },
+      "skill_name_lily_505": {
+        "nameEn": "Condor Dive (Follow-up)",
+        "nameZh": "OD(Only) ┗ 斗爆秃鹰潜"
+      },
+      "skill_name_lily_506": {
+        "nameEn": "OD Condor Dive",
+        "nameZh": "墨西哥台风"
+      },
+      "skill_name_lily_507": {
+        "nameEn": "Mexican Typhoon",
+        "nameZh": "秃鹰潜"
+      },
+      "skill_name_lily_601": {
+        "nameEn": "Breezing Hawk",
+        "nameZh": "轻风鹰"
+      },
+      "skill_name_lily_602": {
+        "nameEn": "Thunderbird",
+        "nameZh": "雷鸟"
+      },
+      "skill_name_lily_603": {
+        "nameEn": "Soaring Thunderbird",
+        "nameZh": "空中雷鸟"
+      },
+      "skill_name_lily_604": {
+        "nameEn": "Raging Typhoon",
+        "nameZh": "暴怒台风"
+      }
+    }
+  },
+  "cammy": {
+    "nameZh": "嘉米",
+    "nameEn": "Cammy",
+    "moves": {
+      "skill_name_cammy_501": {
+        "nameEn": "Spiral Arrow",
+        "nameZh": "螺旋飞箭"
+      },
+      "skill_name_cammy_502": {
+        "nameEn": "Cannon Spike",
+        "nameZh": "神枪机兵"
+      },
+      "skill_name_cammy_503": {
+        "nameEn": "Quick Spin Knuckle",
+        "nameZh": "机兵突击"
+      },
+      "skill_name_cammy_504": {
+        "nameEn": "Cannon Strike",
+        "nameZh": "神枪机兵"
+      },
+      "skill_name_cammy_505": {
+        "nameEn": "Hooligan Combination",
+        "nameZh": "流氓组合技"
+      },
+      "skill_name_cammy_506": {
+        "nameEn": "Razor's Edge Slicer",
+        "nameZh": "螺旋飞箭"
+      },
+      "skill_name_cammy_507": {
+        "nameEn": "Cannon Strike",
+        "nameZh": "神枪机兵"
+      },
+      "skill_name_cammy_508": {
+        "nameEn": "Reverse Edge",
+        "nameZh": "机兵突击"
+      },
+      "skill_name_cammy_509": {
+        "nameEn": "Fatal Leg Twister",
+        "nameZh": "快旋反手拳"
+      },
+      "skill_name_cammy_510": {
+        "nameEn": "Silent Step",
+        "nameZh": "流氓组合技"
+      },
+      "skill_name_cammy_601": {
+        "nameEn": "Spin Drive Smasher",
+        "nameZh": "螺旋驱动碎"
+      },
+      "skill_name_cammy_602": {
+        "nameEn": "Killer Bee Spin",
+        "nameZh": "杀人蜂回旋"
+      },
+      "skill_name_cammy_603": {
+        "nameEn": "Aerial Killer Bee Spin",
+        "nameZh": "空中杀人蜂回旋"
+      },
+      "skill_name_cammy_604": {
+        "nameEn": "Delta Red Assault",
+        "nameZh": "红色三角洲强袭"
+      }
+    }
+  },
+  "rashid": {
+    "nameZh": "拉希德",
+    "nameEn": "Rashid",
+    "moves": {
+      "skill_name_rashid_501": {
+        "nameEn": "Spinning Mixer",
+        "nameZh": "旋风踢射"
+      },
+      "skill_name_rashid_502": {
+        "nameEn": "Eagle Spike",
+        "nameZh": "雄鹰踢"
+      },
+      "skill_name_rashid_503": {
+        "nameEn": "Whirlwind Shot",
+        "nameZh": "回旋搅"
+      },
+      "skill_name_rashid_504": {
+        "nameEn": "Arabian Cyclone",
+        "nameZh": "阿拉伯飓风"
+      },
+      "skill_name_rashid_505": {
+        "nameEn": "Wing Stroke",
+        "nameZh": "阿拉伯高空"
+      },
+      "skill_name_rashid_506": {
+        "nameEn": "Rolling Assault",
+        "nameZh": "旋风踢射"
+      },
+      "skill_name_rashid_507": {
+        "nameEn": "Nail Assault",
+        "nameZh": "雄鹰踢"
+      },
+      "skill_name_rashid_508": {
+        "nameEn": "Arabian Skyhigh",
+        "nameZh": "回旋搅"
+      },
+      "skill_name_rashid_601": {
+        "nameEn": "Super Rashid Kick",
+        "nameZh": "超级拉希德踢"
+      },
+      "skill_name_rashid_602": {
+        "nameEn": "Ysaar",
+        "nameZh": "龙卷风"
+      },
+      "skill_name_rashid_603": {
+        "nameEn": "Altair",
+        "nameZh": "飞翔之鹰"
+      }
+    }
+  },
+  "aki": {
+    "nameZh": "阿鬼",
+    "nameEn": "A.K.I.",
+    "moves": {
+      "skill_name_aki_501": {
+        "nameEn": "Nightshade Pulse",
+        "nameZh": "紫烟炮"
+      },
+      "skill_name_aki_502": {
+        "nameEn": "Nightshade Chaser",
+        "nameZh": "紫泡泉"
+      },
+      "skill_name_aki_503": {
+        "nameEn": "Orchid Spring",
+        "nameZh": "紫泡撒"
+      },
+      "skill_name_aki_504": {
+        "nameEn": "Toxic Wreath",
+        "nameZh": "蛇头鞭"
+      },
+      "skill_name_aki_505": {
+        "nameEn": "Serpent Lash",
+        "nameZh": "凶袭突"
+      },
+      "skill_name_aki_506": {
+        "nameEn": "Cruel Fate",
+        "nameZh": "蛇轻功"
+      },
+      "skill_name_aki_507": {
+        "nameEn": "Snake Step",
+        "nameZh": "恶鬼蛇行"
+      },
+      "skill_name_aki_508": {
+        "nameEn": "Sinister Slide",
+        "nameZh": "紫烟泡"
+      },
+      "skill_name_aki_509": {
+        "nameEn": "Venomous Fang",
+        "nameZh": "紫泡泉"
+      },
+      "skill_name_aki_510": {
+        "nameEn": "Heel Strike",
+        "nameZh": "紫泡撒"
+      },
+      "skill_name_aki_511": {
+        "nameEn": "Entrapment",
+        "nameZh": "蛇头鞭"
+      },
+      "skill_name_aki_601": {
+        "nameEn": "Deadly Implication",
+        "nameZh": "死尸累累"
+      },
+      "skill_name_aki_602": {
+        "nameEn": "Tainted Talons",
+        "nameZh": "紫烟裂爪"
+      },
+      "skill_name_aki_603": {
+        "nameEn": "Claws of Ya Zi",
+        "nameZh": "睚眦"
+      }
+    }
+  },
+  "ed": {
+    "nameZh": "爱德",
+    "nameEn": "Ed",
+    "moves": {
+      "skill_name_ed_501": {
+        "nameEn": "Psycho Spark",
+        "nameZh": "精神力闪光"
+      },
+      "skill_name_ed_502": {
+        "nameEn": "Psycho Shoot",
+        "nameZh": "精神力上勾拳"
+      },
+      "skill_name_ed_503": {
+        "nameEn": "Psycho Uppercut",
+        "nameZh": "精神力闪攻"
+      },
+      "skill_name_ed_504": {
+        "nameEn": "Psycho Blitz",
+        "nameZh": "精神力闪刺拳"
+      },
+      "skill_name_ed_505": {
+        "nameEn": "Psycho Flicker",
+        "nameZh": "诛杀步 (前方)"
+      },
+      "skill_name_ed_506": {
+        "nameEn": "Kill Rush (Forward)",
+        "nameZh": "诛杀步 (后方)"
+      },
+      "skill_name_ed_507": {
+        "nameEn": "Kill Switch Break",
+        "nameZh": "精神力闪光"
+      },
+      "skill_name_ed_508": {
+        "nameEn": "Kill Switch Chaser",
+        "nameZh": "精神力上勾拳"
+      },
+      "skill_name_ed_509": {
+        "nameEn": "Kill Rush (Backward)",
+        "nameZh": "精神力闪攻"
+      },
+      "skill_name_ed_601": {
+        "nameEn": "Psycho Storm",
+        "nameZh": "精神力风暴"
+      },
+      "skill_name_ed_602": {
+        "nameEn": "Psycho Cannon",
+        "nameZh": "精神力炮弹"
+      },
+      "skill_name_ed_603": {
+        "nameEn": "Psycho Chamber",
+        "nameZh": "精神力空间"
+      }
+    }
+  },
+  "akuma": {
+    "nameZh": "豪鬼",
+    "nameEn": "Akuma",
+    "moves": {
+      "skill_name_gouki_akuma_501": {
+        "nameEn": "Gou Hadoken",
+        "nameZh": "豪波动拳"
+      },
+      "skill_name_gouki_akuma_502": {
+        "nameEn": "Zanku Hadoken",
+        "nameZh": "斩空波动拳"
+      },
+      "skill_name_gouki_akuma_503": {
+        "nameEn": "Gou Shoryuken",
+        "nameZh": "豪升龙拳"
+      },
+      "skill_name_gouki_akuma_504": {
+        "nameEn": "Tatsumaki Zanku-kyaku",
+        "nameZh": "金刚灼火"
+      },
+      "skill_name_gouki_akuma_505": {
+        "nameEn": "Aerial Tatsumaki Zanku-kyaku",
+        "nameZh": "龙卷斩空腿"
+      },
+      "skill_name_gouki_akuma_506": {
+        "nameEn": "Adamant Flame",
+        "nameZh": "空中龙卷斩空腿"
+      },
+      "skill_name_gouki_akuma_507": {
+        "nameEn": "Demon Raid",
+        "nameZh": "百鬼袭"
+      },
+      "skill_name_gouki_akuma_508": {
+        "nameEn": "Demon Low Slash",
+        "nameZh": "阿修罗闪空"
+      },
+      "skill_name_gouki_akuma_509": {
+        "nameEn": "Demon Guillotine",
+        "nameZh": "胧"
+      },
+      "skill_name_gouki_akuma_510": {
+        "nameEn": "Demon Blade Kick",
+        "nameZh": "豪波动拳"
+      },
+      "skill_name_gouki_akuma_511": {
+        "nameEn": "Demon Swoop",
+        "nameZh": "斩空波动拳"
+      },
+      "skill_name_gouki_akuma_512": {
+        "nameEn": "Demon Gou Zanku",
+        "nameZh": "豪升龙拳"
+      },
+      "skill_name_gouki_akuma_513": {
+        "nameEn": "Demon Gou Rasen",
+        "nameZh": "金刚灼火"
+      },
+      "skill_name_gouki_akuma_514": {
+        "nameEn": "Ashura Senku",
+        "nameZh": "龙卷斩空腿"
+      },
+      "skill_name_gouki_akuma_515": {
+        "nameEn": "Oboro Throw",
+        "nameZh": "空中龙卷斩空腿"
+      },
+      "skill_name_gouki_akuma_601": {
+        "nameEn": "Messatsu Gohado",
+        "nameZh": "灭杀豪波动"
+      },
+      "skill_name_gouki_akuma_602": {
+        "nameEn": "Tenma Gozanku",
+        "nameZh": "天魔豪斩空"
+      },
+      "skill_name_gouki_akuma_603": {
+        "nameEn": "Empyrean's End",
+        "nameZh": "崩天劫火"
+      },
+      "skill_name_gouki_akuma_604": {
+        "nameEn": "Sip of Calamity",
+        "nameZh": "祸坏"
+      },
+      "skill_name_gouki_akuma_605": {
+        "nameEn": "Shun Goku Satsu",
+        "nameZh": "瞬狱杀"
+      }
+    }
+  },
+  "m-bison": {
+    "nameZh": "维加",
+    "nameEn": "M. Bison",
+    "moves": {
+      "skill_name_vega_mbison_501": {
+        "nameEn": "Psycho Crusher Attack",
+        "nameZh": "精神力旋冲击"
+      },
+      "skill_name_vega_mbison_502": {
+        "nameEn": "Double Knee Press",
+        "nameZh": "双膝爆"
+      },
+      "skill_name_vega_mbison_503": {
+        "nameEn": "Backfist Combo",
+        "nameZh": "反手拳连招"
+      },
+      "skill_name_vega_mbison_504": {
+        "nameEn": "Shadow Rise",
+        "nameZh": "影升"
+      },
+      "skill_name_vega_mbison_505": {
+        "nameEn": "Head Press",
+        "nameZh": "┣ 头部踏压"
+      },
+      "skill_name_vega_mbison_506": {
+        "nameEn": "Somersault Skull Diver",
+        "nameZh": "┃  ┗ 空翻头骨落"
+      },
+      "skill_name_vega_mbison_507": {
+        "nameEn": "Devil Reverse",
+        "nameZh": "┗ 逆魔破"
+      },
+      "skill_name_vega_mbison_508": {
+        "nameEn": "OD Head Press",
+        "nameZh": "精神力旋冲击"
+      },
+      "skill_name_vega_mbison_509": {
+        "nameEn": "OD Devil Reverse",
+        "nameZh": "双膝爆"
+      },
+      "skill_name_vega_mbison_601": {
+        "nameEn": "Knee Press Nightmare",
+        "nameZh": "膝爆梦魇"
+      },
+      "skill_name_vega_mbison_602": {
+        "nameEn": "Psycho Punisher",
+        "nameZh": "精神力惩罚者"
+      },
+      "skill_name_vega_mbison_603": {
+        "nameEn": "Unlimited Psycho Crusher",
+        "nameZh": "终极精神力旋冲"
+      }
+    }
+  },
+  "terry": {
+    "nameZh": "特瑞",
+    "nameEn": "Terry",
+    "moves": {
+      "skill_name_terry_501": {
+        "nameEn": "Power Wave",
+        "nameZh": "能量波"
+      },
+      "skill_name_terry_502": {
+        "nameEn": "Round Wave",
+        "nameZh": "圆波"
+      },
+      "skill_name_terry_503": {
+        "nameEn": "Quick Burn",
+        "nameZh": "快速燃烧"
+      },
+      "skill_name_terry_504": {
+        "nameEn": "Burning Knuckle",
+        "nameZh": "燃烧指节"
+      },
+      "skill_name_terry_505": {
+        "nameEn": "Power Charge",
+        "nameZh": "升龙摔"
+      },
+      "skill_name_terry_506": {
+        "nameEn": "Crack Shoot",
+        "nameZh": "能量冲锋"
+      },
+      "skill_name_terry_507": {
+        "nameEn": "Rising Tackle",
+        "nameZh": "崩裂喷射"
+      },
+      "skill_name_terry_601": {
+        "nameEn": "Buster Wolf",
+        "nameZh": "非凡之狼"
+      },
+      "skill_name_terry_602": {
+        "nameEn": "Power Geyser",
+        "nameZh": "升龙牙"
+      },
+      "skill_name_terry_603": {
+        "nameEn": "Twin Geyser",
+        "nameZh": "非凡之狼"
+      },
+      "skill_name_terry_604": {
+        "nameEn": "Triple Geyser",
+        "nameZh": "能量喷泉"
+      },
+      "skill_name_terry_605": {
+        "nameEn": "Rising Fang",
+        "nameZh": "升龙牙"
+      }
+    }
+  },
+  "mai": {
+    "nameZh": "不知火舞",
+    "nameEn": "Mai",
+    "moves": {
+      "skill_name_mai_501": {
+        "nameEn": "Kachousen",
+        "nameZh": "花蝶扇"
+      },
+      "skill_name_mai_502": {
+        "nameEn": "Midare Kachousen",
+        "nameZh": "龙炎舞"
+      },
+      "skill_name_mai_503": {
+        "nameEn": "Ryuuenbu",
+        "nameZh": "必杀忍蜂"
+      },
+      "skill_name_mai_504": {
+        "nameEn": "Hissatsu Shinobi Bachi",
+        "nameZh": "飞翔龙炎阵"
+      },
+      "skill_name_mai_505": {
+        "nameEn": "Hishou Ryuuenjin",
+        "nameZh": "鼯鼠之舞"
+      },
+      "skill_name_mai_506": {
+        "nameEn": "Musasabi no Mai",
+        "nameZh": "花蝶扇"
+      },
+      "skill_name_mai_601": {
+        "nameEn": "Kagerou no Mai",
+        "nameZh": "阳炎之舞"
+      },
+      "skill_name_mai_602": {
+        "nameEn": "Chou Hissatsu Shinobi Bachi",
+        "nameZh": "超必杀忍蜂"
+      },
+      "skill_name_mai_603": {
+        "nameEn": "Air Chou Hissatsu Shinobi Bachi",
+        "nameZh": "空中超必杀忍蜂"
+      },
+      "skill_name_mai_604": {
+        "nameEn": "Shiranui Ryuu: Enbu Ada Zakura",
+        "nameZh": "不知火流·炎舞仇樱"
+      }
+    }
+  },
+  "elena": {
+    "nameZh": "艾琳娜",
+    "nameEn": "Elena",
+    "moves": {
+      "skill_name_elena_501": {
+        "nameEn": "Rhino Horn",
+        "nameZh": "犀角踢"
+      },
+      "skill_name_elena_502": {
+        "nameEn": "Scratch Wheel",
+        "nameZh": "轮刮踢"
+      },
+      "skill_name_elena_503": {
+        "nameEn": "Lynx Song",
+        "nameZh": "旋转镰刀"
+      },
+      "skill_name_elena_504": {
+        "nameEn": "Leopard Snap",
+        "nameZh": "连结之歌"
+      },
+      "skill_name_elena_505": {
+        "nameEn": "Harvest Circle",
+        "nameZh": "半月弧影踢"
+      },
+      "skill_name_elena_506": {
+        "nameEn": "Mallet Smash",
+        "nameZh": "犀角踢"
+      },
+      "skill_name_elena_507": {
+        "nameEn": "Lynx Whirl",
+        "nameZh": "连结之歌"
+      },
+      "skill_name_elena_508": {
+        "nameEn": "Spinning Scythe",
+        "nameZh": "半月弧影踢"
+      },
+      "skill_name_elena_509": {
+        "nameEn": "Lynx Whirl",
+        "nameZh": "连结之歌"
+      },
+      "skill_name_elena_510": {
+        "nameEn": "Moon Glider",
+        "nameZh": "旋转镰刀"
+      },
+      "skill_name_elena_601": {
+        "nameEn": "Meteor Volley",
+        "nameZh": "流星凌空踢"
+      },
+      "skill_name_elena_602": {
+        "nameEn": "Revival Dance",
+        "nameZh": "复苏之歌"
+      },
+      "skill_name_elena_603": {
+        "nameEn": "Song of the Grasslands",
+        "nameZh": "草原之歌"
+      }
+    }
+  },
+  "sagat": {
+    "nameZh": "沙加特",
+    "nameEn": "Sagat",
+    "moves": {
+      "skill_name_sagat_501": {
+        "nameEn": "High Tiger Shot",
+        "nameZh": "猛虎波"
+      },
+      "skill_name_sagat_502": {
+        "nameEn": "Low Tiger Shot",
+        "nameZh": "下段猛虎波"
+      },
+      "skill_name_sagat_503": {
+        "nameEn": "Tiger Uppercut",
+        "nameZh": "猛虎升龙破"
+      },
+      "skill_name_sagat_504": {
+        "nameEn": "Tiger Knee Crush",
+        "nameZh": "猛虎跳膝撞"
+      },
+      "skill_name_sagat_505": {
+        "nameEn": "Tiger Nexus",
+        "nameZh": "猛虎连结"
+      },
+      "skill_name_sagat_506": {
+        "nameEn": "Mighty Tiger",
+        "nameZh": "猛虎波"
+      },
+      "skill_name_sagat_507": {
+        "nameEn": "Greedy Tiger",
+        "nameZh": "下段猛虎波"
+      },
+      "skill_name_sagat_508": {
+        "nameEn": "Nova Tiger",
+        "nameZh": "猛虎跳膝撞"
+      },
+      "skill_name_sagat_601": {
+        "nameEn": "Tiger Cannon",
+        "nameZh": "猛虎炮"
+      },
+      "skill_name_sagat_602": {
+        "nameEn": "Savage Tiger",
+        "nameZh": "残暴之虎"
+      },
+      "skill_name_sagat_603": {
+        "nameEn": "Savage Tiger Raid",
+        "nameZh": "猛虎征服者"
+      },
+      "skill_name_sagat_604": {
+        "nameEn": "Savage Tiger Zenith",
+        "nameZh": "猛虎炮"
+      },
+      "skill_name_sagat_605": {
+        "nameEn": "Savage Tiger Pendulum",
+        "nameZh": "残暴之虎"
+      },
+      "skill_name_sagat_606": {
+        "nameEn": "Savage Tiger Stomp",
+        "nameZh": "猛虎征服者"
+      },
+      "skill_name_sagat_607": {
+        "nameEn": "Tiger Vanquisher",
+        "nameZh": "残暴之虎重锤"
+      }
+    }
+  },
+  "c-viper": {
+    "nameZh": "深红毒蛇",
+    "nameEn": "C. Viper",
+    "moves": {
+      "skill_name_cviper_501": {
+        "nameEn": "Thunder Dash",
+        "nameZh": "雷电掴打"
+      },
+      "skill_name_cviper_502": {
+        "nameEn": "Tracer Combination",
+        "nameZh": "烈焰踢"
+      },
+      "skill_name_cviper_503": {
+        "nameEn": "Feint",
+        "nameZh": "空中烈焰踢"
+      },
+      "skill_name_cviper_504": {
+        "nameEn": "Burning Kick",
+        "nameZh": "震地重锤"
+      },
+      "skill_name_cviper_505": {
+        "nameEn": "Knuckled Pursuit",
+        "nameZh": "蓄能之力"
+      },
+      "skill_name_cviper_506": {
+        "nameEn": "Double Burn",
+        "nameZh": "蓄能之力"
+      },
+      "skill_name_cviper_507": {
+        "nameEn": "Aerial Burning Kick",
+        "nameZh": "雷电掴打"
+      },
+      "skill_name_cviper_508": {
+        "nameEn": "Seismic Hammer",
+        "nameZh": "烈焰踢"
+      },
+      "skill_name_cviper_509": {
+        "nameEn": "Feint",
+        "nameZh": "空中烈焰踢"
+      },
+      "skill_name_cviper_510": {
+        "nameEn": "Focus Force",
+        "nameZh": "震地重锤"
+      },
+      "skill_name_cviper_601": {
+        "nameEn": "Limit Decoupler",
+        "nameZh": "弹击步"
+      },
+      "skill_name_cviper_602": {
+        "nameEn": "Mission Complete",
+        "nameZh": "任务终结"
+      },
+      "skill_name_cviper_603": {
+        "nameEn": "Hard Luck Rejector",
+        "nameZh": "厄运排斥者"
+      }
+    }
+  },
+  "alex": {
+    "nameZh": "阿里克斯",
+    "nameEn": "Alex",
+    "moves": {
+      "skill_name_alex_501": {
+        "nameEn": "Flash Axe",
+        "nameZh": "闪光手斧"
+      },
+      "skill_name_alex_502": {
+        "nameEn": "Flash Chop",
+        "nameZh": "闪光手刀"
+      },
+      "skill_name_alex_503": {
+        "nameEn": "Aerial Knee Smash",
+        "nameZh": "空中膝撞"
+      },
+      "skill_name_alex_504": {
+        "nameEn": "Power Bomb",
+        "nameZh": "炸弹摔"
+      },
+      "skill_name_alex_505": {
+        "nameEn": "Hyper Bomb",
+        "nameZh": "闪光手斧"
+      },
+      "skill_name_alex_601": {
+        "nameEn": "Raging Spear",
+        "nameZh": "狂怒飞冲"
+      },
+      "skill_name_alex_602": {
+        "nameEn": "Sledgecross Hammer",
+        "nameZh": "交叉猛摔"
+      },
+      "skill_name_alex_603": {
+        "nameEn": "Omega Wing Buster",
+        "nameZh": "最终臂摔"
+      },
+      "skill_name_alex_604": {
+        "nameEn": "The Final Prison",
+        "nameZh": "终极捕获"
+      }
+    }
+  }
+}

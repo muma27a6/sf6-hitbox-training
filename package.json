@@ -11,6 +11,7 @@
     "prepare": "husky install || true",
     "dev": "pnpm -C packages/client start",
     "start": "pnpm -C packages/client start",
+    "sync:movelist": "node scripts/download-command-lists.mjs",
     "husky-msg-init": "husky add .husky/pre-commit \"npx lint-staged --allow-empty \"$1\"\"&husky add .husky/commit-msg \"npx commitlint --edit \"$1\"\"",
     "changelog": "conventional-changelog -p angular -i CHANGELOG.md -s",
     "check:deps": "ncu",

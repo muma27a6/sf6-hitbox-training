@@ -96,7 +96,9 @@ function App() {
               <span>角色</span>
               <Select
                 value={characterId}
-                style={{ width: 180 }}
+                style={{ width: 220 }}
+                showSearch
+                optionFilterProp="label"
                 options={characterOptions}
                 onChange={(id: CharacterId) => {
                   setCharacterId(id);

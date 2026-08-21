@@ -7,6 +7,10 @@ declare global {
   }
   interface ImportMeta {
     readonly env: ImportMetaEnv;
+    glob: (
+      pattern: string,
+      options?: { eager?: boolean; import?: string },
+    ) => Record<string, unknown>;
   }
 }
 export {};
